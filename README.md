@@ -2,6 +2,8 @@
 
 A full Linux cursor theme in dark iron and silver, with a glowing rune.
 
+![The picker window: a large arrow preview, rune buttons, colour swatches and a strip of other cursors](screenshot.png)
+
 Download `Barrow-King-Cursor-x86_64.AppImage` from the
 [latest release](https://github.com/gkuba/Barrow-King-Cursor/releases/latest) and double-click it. If your file manager asks, allow it to run as a program.
 It needs a 64-bit Intel or AMD distro with glibc 2.34 or newer (Ubuntu 22.04, Debian 12, Fedora 35).
